@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm currently a student studying Computer Science at SUNY Old Westbury.
+I'm at the very beginning of my journey in IT. I'll be adding to this page in the future.
+
 <!--
 **jamesk3263827/jamesk3263827** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
